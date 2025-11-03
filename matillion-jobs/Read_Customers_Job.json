@@ -1,0 +1,16 @@
+{
+  "version": "2.0",
+  "name": "Read_Customers_Job_v2.0",
+  "project": "MyDataWarehouse",
+  "components": [
+    {
+      "id": 1,
+      "name": "Database Query",
+      "type": "Query",
+      "properties": {
+        "database": "Source_MSSQL",
+        "sql": "SELECT UserID, UserName, Email, UserType FROM dbo.Users WHERE IsActive = 1"
+      }
+    }
+  ]
+}
